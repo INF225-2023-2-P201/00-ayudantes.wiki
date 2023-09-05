@@ -8,3 +8,4 @@ Somos el Grupo 0, compuesto por:
 
 # Páginas
 
+[Diagrama de contexto](https://github.com/INF225-2023-2-P201/00-ayudantes/wiki/Diagrama-de-contexto)
